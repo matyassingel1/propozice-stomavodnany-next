@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[24967,["/propozice-stomavodnany-next/_next/static/chunks/0-uz91uu76krb.js","/propozice-stomavodnany-next/_next/static/chunks/15-eh7-58pv-_.js"],"default"]
+3:I[23862,["/propozice-stomavodnany-next/_next/static/chunks/0-uz91uu76krb.js","/propozice-stomavodnany-next/_next/static/chunks/15-eh7-58pv-_.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"ekPCj0wnoApU1_AlRv6nn"}
